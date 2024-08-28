@@ -10,6 +10,7 @@ import Link from 'next/link'
 
 export default function StepsSection({ lang, dict }: StepsSectionProps) {
   const { loginOrConnect } = useSession()
+
   return (
     <Section heading={dict.footer.stepsInfo}>
       <div
